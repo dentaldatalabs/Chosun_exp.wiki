@@ -1,4 +1,4 @@
-Welcome to the Chosun_exp wiki!
+First Trial
 # 5h exhibition
 ![IMG_2251](https://github.com/dentaldatalabs/Chosun_exp/assets/130517444/13ca78f4-905b-4389-a7d4-dcce95acdee3)
 # 2h exhibition
